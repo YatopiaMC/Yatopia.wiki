@@ -1,5 +1,3 @@
-## Config entries
-
 ### disableEntityStuckChecks
 ``Default``: ``false`` Entities don't check if they are stuck in a wall and should suffocate. E.g useful in hubs where player damage is canceled anyway.
 

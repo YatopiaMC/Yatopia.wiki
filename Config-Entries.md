@@ -1,9 +1,3 @@
-### async-advancements
-``Default``: ``true`` Applies and loads advancements asynchronous. 
-
-### use-faster-eigencraft-redstone
-``Default``: ``false`` Makes redstone faster, experimental.
-
 ### disableEntityStuckChecks
 ``Default``: ``false`` Entities don't check if they are stuck in a wall and should suffocate. E.g useful in hubs where player damage is canceled anyway.
 
@@ -32,7 +26,7 @@
 ``Default``: ``false`` Addon for ``villager.simplerVillagerBehavior``, gives villagers the ability to drink an invisibility potion like wandering traders at night to make it less likely for them to be killed since (for now) they don't stay at the village/use their houses at night and no ability for them to respawn.
 
 ### tick-empty-hoppers
-``Default``: ``false`` If the server should tick empty hoppers, recommended on false.
+``Default``: ``true`` If the server should tick empty hoppers, recommended on true if you want hoppers to pickup items.
 
 ### fast-feature-search-dont-load
 ``Default``: ``false``

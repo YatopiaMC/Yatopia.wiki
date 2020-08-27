@@ -1,0 +1,10 @@
+NOTE: The configurations below are the ones you recommend but should not be taken literally because each server is different and has a different purpose. Please review the settings before applying them.
+***
+* server.properties: https://frama.link/YatopiaServerProperties
+* bukkit.yml: https://frama.link/YatopiaBukkitYml
+* spigot.yml: https://frama.link/YatopiaSpigotYml
+* paper.yml: https://frama.link/YatopiaPaperYml
+* purpur.yml: https://frama.link/YatopiaPurpurYml
+* yatopia.yml: https://frama.link/YatopiaYatopiaYml
+***
+If you have any suggestions or questions feel free to join our discord: https://discord.io/YatopiaMC

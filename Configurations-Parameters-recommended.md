@@ -6,7 +6,7 @@ NOTE 2: **Please do not deposit these files in your server folder**, the configu
 * server.properties: https://frama.link/YatopiaServerProperties
 * bukkit.yml: https://frama.link/YatopiaBukkitYml
 * spigot.yml: https://frama.link/YatopiaSpigotYml
-* paper.yml: https://frama.link/YatopiaPaperYml
+* paper.yml: https://frama.link/YatopiaPaperYml1
 * purpur.yml: https://frama.link/YatopiaPurpurYml
 * yatopia.yml: https://frama.link/YatopiaYatopiaYml1
 ***

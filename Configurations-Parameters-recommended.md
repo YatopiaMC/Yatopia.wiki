@@ -8,6 +8,6 @@ NOTE 2: **Please do not deposit these files in your server folder**, the configu
 * spigot.yml: https://frama.link/YatopiaSpigotYml
 * paper.yml: https://frama.link/YatopiaPaperYml
 * purpur.yml: https://frama.link/YatopiaPurpurYml
-* yatopia.yml: https://frama.link/YatopiaYatopiaYml
+* yatopia.yml: https://frama.link/YatopiaYatopiaYml1
 ***
 If you have any suggestions or questions feel free to join our discord: https://discord.io/YatopiaMC

@@ -1,7 +1,7 @@
 NOTE: The configurations below are the ones you recommend but should not be taken literally because each server is different and has a different purpose. Please review the settings before applying them.
 
 
-NOTE 2: **Please do not deposit these files in your server folder**, the configuration entries are subject to change as updates are made: SO: use these files as a basis for your configurations
+NOTE 2: **Please do not deposit these files in your server folder**, the configuration entries are subject to change as updates are made (If you use it, your server will break) SO: use these files as a basis for **your** configurations
 ***
 * server.properties: https://frama.link/YatopiaServerProperties
 * bukkit.yml: https://frama.link/YatopiaBukkitYml

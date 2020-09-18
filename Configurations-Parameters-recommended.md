@@ -1,3 +1,5 @@
+[EDIT]: DON'T USE IT PLEASE, I KNOW THERR ARE ISSUES BUT I HAVE NO TIME TO EDIT IT. I'LL WORK ON A BETTER SOLUTION LATER.
+
 NOTE: The configurations below are the ones you recommend but should not be taken literally because each server is different and has a different purpose. Please review the settings before applying them.
 
 

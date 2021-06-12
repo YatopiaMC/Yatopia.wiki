@@ -83,7 +83,7 @@ config-version: 1
 ```
 #### pigmen:
 ```yml
-    dont-target-unless-hit
+    dont-target-unless-hit: false
     // If pigmens should target players without being hit.
 ```
 ### collisions:
